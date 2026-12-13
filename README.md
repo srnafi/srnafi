@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=F8FAFC&center=true&vCenter=true&width=650&lines=I+build+tools+that+fix+annoyances;Desktop+apps+%26+backend+APIs;C%2B%2B+%C2%B7+C%23+%C2%B7+Python+%C2%B7+AI+Evaluation" />
-  <img alt="I build tools that fix annoyances" src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=1F2937&center=true&vCenter=true&width=650&lines=I+build+tools+that+fix+annoyances;Desktop+apps+%26+backend+APIs;C%2B%2B+%C2%B7+C%23+%C2%B7+Python+%C2%B7+AI+Evaluation" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=F8FAFC&center=true&vCenter=true&width=650&lines=I+build+tools+that+fix+annoyances;Desktop+apps+%26+full-stack+APIs;C%2B%2B+%C2%B7+C%23+%C2%B7+Python+%C2%B7+TypeScript" />
+  <img alt="I build tools that fix annoyances" src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=1F2937&center=true&vCenter=true&width=650&lines=I+build+tools+that+fix+annoyances;Desktop+apps+%26+full-stack+APIs;C%2B%2B+%C2%B7+C%23+%C2%B7+Python+%C2%B7+TypeScript" />
 </picture>
 
 <a href="https://www.linkedin.com/in/srnafi"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-srnafi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a> <a href="mailto:sezarrezanafi@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Get_in_touch-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a> <a href="https://github.com/srnafi?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-Browse-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
@@ -15,6 +15,7 @@
 
 I'm a backend and systems engineer in Dhaka, Bangladesh. Most of what I build starts with an annoyance I face daily, and ends when that annoyance is gone. I care about small binaries, low idle cost and no manual.
 
+- **AbroadGuide**: study-abroad and scholarship planner backed by a multi-stage RAG research pipeline, live FX expense calculator, and profile match scoring.
 - **EX-Expander**: type a shortcode in any app and pick the expansion from a popup. No focus stealing, ~3 MB native build.
 - **LingoLens**: snip a region of the screen and read the translation in place, over the original text.
 - **Left Right Audio Balancer**: two volume sliders with live peak meters on a desktop card. Fixes single-channel Bluetooth headsets, ~390 KB native C++ with <1 MB RAM.
@@ -26,6 +27,24 @@ Open to backend and systems roles, including AI evaluation work.
 ---
 
 ## Featured Projects
+
+### [AbroadGuide](https://abroadguide-one.vercel.app) [![Live on Vercel](https://img.shields.io/badge/Live-Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://abroadguide-one.vercel.app)
+
+Full-stack study-abroad and scholarship planning platform built to replace scattered embassy PDFs, outdated blogs, and currency guesswork with verified numbers, real timelines, and transparent cost math.
+
+- Multi-stage RAG ingestion pipeline (official portals, Wikipedia, Reddit/forums, YouTube) with hybrid semantic + keyword retrieval, automated gap-fill, and deterministic FX/numeric validation before admin approval
+- Interactive expense and bank-solvency calculator modeling tuition, city tier, part-time wages, and multi-year totals in local currency and BDT
+- Natural-language + manual filter workbench with CGPA/IELTS match scoring (`Strong`, `Good`, `Stretch`), shortlist comparison, and deadline calendar
+- Unified Express + React deployment on Vercel Services backed by Neon PostgreSQL + Prisma, with timing-safe admin auth, rate limiting, and SSRF/URL sanitization
+
+<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" /> <img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" /> <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" /> <img alt="Express" src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" /> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" /> <img alt="Prisma" src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" /> <img alt="Vercel" src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
+
+<p align="center">
+  <a href="https://abroadguide-one.vercel.app">
+    <img alt="AbroadGuide: study-abroad and scholarship planner" width="85%" src="assets/abroadguide_preview.png" />
+  </a>
+  <br><sub>Scholarship &amp; study-abroad search, profile match scoring, and interactive solvency/expense calculator</sub>
+</p>
 
 ### [EX-Expander](https://github.com/srnafi/EX-Expander) [![release](https://img.shields.io/github/v/release/srnafi/EX-Expander?style=flat-square)](https://github.com/srnafi/EX-Expander/releases/latest)
 
@@ -92,14 +111,14 @@ Per-ear volume controller for Windows that sits on your desktop as a widget. The
 | | |
 |---|---|
 | **Languages** | C# · C++ · Python · JavaScript / TypeScript · Java · C · Shell · Lua |
-| **Backend** | Node.js · Express · Flask · FastAPI · REST APIs · JWT / RBAC |
+| **Backend** | Node.js · Express · Flask · FastAPI · Prisma · REST APIs · JWT / RBAC |
 | **Databases** | MongoDB · PostgreSQL · SQLite |
 | **Systems & Desktop** | Win32 API · Direct2D · WebView2 · .NET / WPF · PyQt5 · Electron |
 | **Vision / ML tooling** | OpenCV · EasyOCR · OpenVINO |
-| **Tools & Frontend** | Git · Docker · Linux · React |
+| **Tools & Frontend** | Git · Docker · Linux · React · Vite · Vercel |
 
 <div align="left">
-<img alt="C++" width="44" src="https://skillicons.dev/icons?i=cpp" /> <img alt="C#" width="44" src="https://skillicons.dev/icons?i=cs" /> <img alt=".NET" width="44" src="https://skillicons.dev/icons?i=dotnet" /> <img alt="Python" width="44" src="https://skillicons.dev/icons?i=python" /> <img alt="JavaScript" width="44" src="https://skillicons.dev/icons?i=js" /> <img alt="Node.js" width="44" src="https://skillicons.dev/icons?i=nodejs" /> <img alt="Docker" width="44" src="https://skillicons.dev/icons?i=docker" /> <img alt="Git" width="44" src="https://skillicons.dev/icons?i=git" />
+<img alt="C++" width="44" src="https://skillicons.dev/icons?i=cpp" /> <img alt="C#" width="44" src="https://skillicons.dev/icons?i=cs" /> <img alt=".NET" width="44" src="https://skillicons.dev/icons?i=dotnet" /> <img alt="Python" width="44" src="https://skillicons.dev/icons?i=python" /> <img alt="TypeScript" width="44" src="https://skillicons.dev/icons?i=ts" /> <img alt="JavaScript" width="44" src="https://skillicons.dev/icons?i=js" /> <img alt="React" width="44" src="https://skillicons.dev/icons?i=react" /> <img alt="Node.js" width="44" src="https://skillicons.dev/icons?i=nodejs" /> <img alt="PostgreSQL" width="44" src="https://skillicons.dev/icons?i=postgres" /> <img alt="Docker" width="44" src="https://skillicons.dev/icons?i=docker" /> <img alt="Git" width="44" src="https://skillicons.dev/icons?i=git" />
 </div>
 
 ---
